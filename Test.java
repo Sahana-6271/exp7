@@ -3,7 +3,7 @@ public class Test {
 
         System.out.println("Hello! Jenkins CI Pipeline");
 
-        System.out.println("Java Application Executed Successfully");
+        System.out.println("Java Application  is Executed Successfully");
 
     }
 }
